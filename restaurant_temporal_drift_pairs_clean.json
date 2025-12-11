@@ -1,0 +1,762 @@
+[
+  {
+    "pair_id": 1,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000001",
+      "name": "1",
+      "address": "867 N Hermitage Ave, Chicago, IL 60622",
+      "phone": "(800) 586-5735",
+      "num_reviews": 38
+    },
+    "entity_b": {
+      "id": "1445980000001",
+      "name": "1 Place Restaurant",
+      "address": "100 Main St, Chicago, IL 60622",
+      "phone": "(800) 586-5735",
+      "num_reviews": 38
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 2,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000002",
+      "name": "326",
+      "address": "6333 3rd St, Los Angeles, CA 90036",
+      "phone": "(323) 549-2156",
+      "num_reviews": 33
+    },
+    "entity_b": {
+      "id": "1445980000002",
+      "name": "326 Place Diner",
+      "address": "6333 3rd St, Los Angeles, CA 90036",
+      "phone": "(323) 549-2156",
+      "num_reviews": 33
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 3,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000003",
+      "name": "1760",
+      "address": "1760 Polk St, San Francisco, CA 94109",
+      "phone": "(415) 359-1212",
+      "num_reviews": 454
+    },
+    "entity_b": {
+      "id": "1445980000003",
+      "name": "1760",
+      "address": "102 Elm St, San Francisco, CA 94109",
+      "phone": "(415) 359-1212",
+      "num_reviews": 454
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 4,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000008",
+      "name": "10e Restaurant ",
+      "address": "811 W 7th St, Los Angeles, CA 90017",
+      "phone": "(213) 488-1096",
+      "num_reviews": 166
+    },
+    "entity_b": {
+      "id": "1445980000008",
+      "name": "10e Restaurant (New)",
+      "address": "103 Maple Ave, Los Angeles, CA 90017",
+      "phone": "(213) 488-1096",
+      "num_reviews": 166
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 5,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000009",
+      "name": "10th & Wood ",
+      "address": "945 Wood St, Oakland, CA 94607",
+      "phone": "(510) 645-1955",
+      "num_reviews": 275
+    },
+    "entity_b": {
+      "id": "1445980000009",
+      "name": "10th & Wood Bar & Grill",
+      "address": "945 Wood St, Oakland, CA 94607",
+      "phone": "(510) 645-1955",
+      "num_reviews": 275
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 6,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000010",
+      "name": "11th Street Cafe ",
+      "address": "327 W 11th St, New York, NY 10014",
+      "phone": "(212) 924-3804",
+      "num_reviews": 94
+    },
+    "entity_b": {
+      "id": "1445980000010",
+      "name": "11th Street Cafe ",
+      "address": "105 Pine St, New York, NY 10014",
+      "phone": "(212) 924-3804",
+      "num_reviews": 94
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 7,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000011",
+      "name": "1300 on Fillmore ",
+      "address": "1300 Fillmore St, San Francisco, CA 94115",
+      "phone": "(415) 771-7100",
+      "num_reviews": 1168
+    },
+    "entity_b": {
+      "id": "1445980000011",
+      "name": "1300 on Fillmore House",
+      "address": "106 Cedar Ave, San Francisco, CA 94115",
+      "phone": "(415) 771-7100",
+      "num_reviews": 1168
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 8,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000012",
+      "name": "1428 HAIGHT ",
+      "address": "1428 Haight St, San Francisco, CA 94117",
+      "phone": "(415) 864-8484",
+      "num_reviews": 105
+    },
+    "entity_b": {
+      "id": "1445980000012",
+      "name": "1428 HAIGHT Cafe",
+      "address": "1428 Haight St, San Francisco, CA 94117",
+      "phone": "(415) 864-8484",
+      "num_reviews": 105
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 9,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000013",
+      "name": "15 Romolo ",
+      "address": "15 Romolo Pl, San Francisco, CA 94133",
+      "phone": "(415) 398-1359",
+      "num_reviews": 894
+    },
+    "entity_b": {
+      "id": "1445980000013",
+      "name": "15 Romolo ",
+      "address": "108 Sunset Rd, San Francisco, CA 94133",
+      "phone": "(415) 398-1359",
+      "num_reviews": 894
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 10,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000014",
+      "name": "1601 Bar & Kitchen ",
+      "address": "1601 Howard St, San Francisco, CA 94103",
+      "phone": "(415) 552-1601",
+      "num_reviews": 139
+    },
+    "entity_b": {
+      "id": "1445980000014",
+      "name": "1601 Bar & Kitchen (New)",
+      "address": "109 Riverside Dr, San Francisco, CA 94103",
+      "phone": "(415) 552-1601",
+      "num_reviews": 139
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 11,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000015",
+      "name": "1810 Argentinean Restaurant ",
+      "address": "105 W 9th St, Los Angeles, CA 90015",
+      "phone": "(213) 623-1810",
+      "num_reviews": 139
+    },
+    "entity_b": {
+      "id": "1445980000015",
+      "name": "1810 Argentinean Restaurant (New)",
+      "address": "105 W 9th St, Los Angeles, CA 90015",
+      "phone": "(213) 623-1810",
+      "num_reviews": 139
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 12,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000016",
+      "name": "1847 At the Stamm House ",
+      "address": "6625 Century Ave, Middleton, WI 53562",
+      "phone": "(608) 203-9430",
+      "num_reviews": 31
+    },
+    "entity_b": {
+      "id": "1445980000016",
+      "name": "1847 At the Stamm House ",
+      "address": "111 Broadway, Middleton, WI 53562",
+      "phone": "(608) 203-9430",
+      "num_reviews": 31
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 13,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000017",
+      "name": "1855 Saloon and Grill ",
+      "address": "218 S. Main Street, Cottage Grove, WI 53527",
+      "phone": "(608) 839-3700",
+      "num_reviews": 39
+    },
+    "entity_b": {
+      "id": "1445980000017",
+      "name": "1855 Saloon and Grill (New)",
+      "address": "112 Elm St, Cottage Grove, WI 53527",
+      "phone": "(608) 839-3700",
+      "num_reviews": 39
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 14,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000018",
+      "name": "2 White Crew Cleaning ",
+      "address": "3038 N Honore St, Chicago, IL 60657",
+      "phone": "(773) 634-0830",
+      "num_reviews": 26
+    },
+    "entity_b": {
+      "id": "1445980000018",
+      "name": "2 White Crew Cleaning Bistro",
+      "address": "3038 N Honore St, Chicago, IL 60657",
+      "phone": "(773) 634-0830",
+      "num_reviews": 26
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 15,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000019",
+      "name": "20 Spot ",
+      "address": "3565 20th St, San Francisco, CA 94110",
+      "phone": "(415) 624-3140",
+      "num_reviews": 140
+    },
+    "entity_b": {
+      "id": "1445980000019",
+      "name": "20 Spot ",
+      "address": "114 Oak St, San Francisco, CA 94110",
+      "phone": "(415) 624-3140",
+      "num_reviews": 140
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 16,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000021",
+      "name": "21 Shanghai House ",
+      "address": "21 Division St, New York, NY 10002",
+      "phone": "(212) 226-8998",
+      "num_reviews": 117
+    },
+    "entity_b": {
+      "id": "1445980000021",
+      "name": "21 Shanghai House Trattoria",
+      "address": "115 Pine St, New York, NY 10002",
+      "phone": "(212) 226-8998",
+      "num_reviews": 117
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 17,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000022",
+      "name": "23rd Street Cafe ",
+      "address": "936 W 23rd St, Los Angeles, CA 90007",
+      "phone": "(213) 749-1593",
+      "num_reviews": 236
+    },
+    "entity_b": {
+      "id": "1445980000022",
+      "name": "23rd Street Cafe (New)",
+      "address": "936 W 23rd St, Los Angeles, CA 90007",
+      "phone": "(213) 749-1593",
+      "num_reviews": 236
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 18,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000023",
+      "name": "24Karrots Juice Bar ",
+      "address": "2004 W Armitage Ave, Chicago, IL 60647",
+      "phone": "(773) 770-3865",
+      "num_reviews": 32
+    },
+    "entity_b": {
+      "id": "1445980000023",
+      "name": "24Karrots Juice Bar ",
+      "address": "117 Lakeview Blvd, Chicago, IL 60647",
+      "phone": "(773) 770-3865",
+      "num_reviews": 32
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 19,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000024",
+      "name": "25 Degrees ",
+      "address": "736 N Clark St, Chicago, IL 60654",
+      "phone": "(312) 943-9700",
+      "num_reviews": 523
+    },
+    "entity_b": {
+      "id": "1445980000024",
+      "name": "25 Degrees Eatery",
+      "address": "118 Sunset Rd, Chicago, IL 60654",
+      "phone": "(312) 943-9700",
+      "num_reviews": 523
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 20,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "1445980000025",
+      "name": "25 Degrees ",
+      "address": "7000 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 785-7244",
+      "num_reviews": 1509
+    },
+    "entity_b": {
+      "id": "1445980000025",
+      "name": "25 Degrees Grill",
+      "address": "7000 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 785-7244",
+      "num_reviews": 1509
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 21,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000026",
+      "name": "25 Degrees ",
+      "address": "7000 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 785-7244",
+      "num_reviews": 1508
+    },
+    "entity_b": {
+      "id": "1445980000026",
+      "name": "25 Degrees ",
+      "address": "7000 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 785-7245",
+      "num_reviews": 1503
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 22,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000027",
+      "name": "2nd Wind Exercise ",
+      "address": "434 Gammon Place, Madison, WI 53719",
+      "phone": "(608) 286-1111",
+      "num_reviews": 0
+    },
+    "entity_b": {
+      "id": "1445980000027",
+      "name": "2nd Wind Exercise ",
+      "address": "434 Gammon Place, Madison, WI 53719",
+      "phone": "(608) 286-1113",
+      "num_reviews": 0
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 23,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000028",
+      "name": "33 Taps ",
+      "address": "6263 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 962-1400",
+      "num_reviews": 328
+    },
+    "entity_b": {
+      "id": "1445980000028",
+      "name": "33 Taps ",
+      "address": "6263 Hollywood Blvd, Los Angeles, CA 90028",
+      "phone": "(323) 962-1400",
+      "num_reviews": 313
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 24,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000029",
+      "name": "3639 Wrigley Rooftop ",
+      "address": "3639 N Sheffield Ave, Chicago, IL 60687",
+      "phone": "(312) 382-9100",
+      "num_reviews": 58
+    },
+    "entity_b": {
+      "id": "1445980000029",
+      "name": "3639 Wrigley Rooftop ",
+      "address": "3639 N Sheffield Ave, Chicago, IL 60687",
+      "phone": "(312) 382-9101",
+      "num_reviews": 78
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 25,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000030",
+      "name": "4 Day Furniture ",
+      "address": "4636 E Washington, Madison, WI 53704",
+      "phone": "(608) 709-1244",
+      "num_reviews": 0
+    },
+    "entity_b": {
+      "id": "1445980000030",
+      "name": "4 Day Furniture ",
+      "address": "4636 E Washington, Madison, WI 53704",
+      "phone": "(608) 709-1246",
+      "num_reviews": 0
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 26,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000031",
+      "name": "4&20 Bakery & Cafe ",
+      "address": "305 N 4th St, Madison, WI 53704",
+      "phone": "(608) 819-8893",
+      "num_reviews": 98
+    },
+    "entity_b": {
+      "id": "1445980000031",
+      "name": "4&20 Bakery & Cafe ",
+      "address": "305 N 4th St, Madison, WI 53704",
+      "phone": "(608) 819-8893",
+      "num_reviews": 108
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 27,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000032",
+      "name": "43 North ",
+      "address": "108 King St, Madison, WI 53703",
+      "phone": "(608) 255-4343",
+      "num_reviews": 83
+    },
+    "entity_b": {
+      "id": "1445980000032",
+      "name": "43 North ",
+      "address": "108 King St, Madison, WI 53703",
+      "phone": "(608) 255-4344",
+      "num_reviews": 68
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 28,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000033",
+      "name": "4505 Burgers & BBQ ",
+      "address": "705 Divisadero St, San Francisco, CA 94117",
+      "phone": "(415) 231-6993",
+      "num_reviews": 654
+    },
+    "entity_b": {
+      "id": "1445980000033",
+      "name": "4505 Burgers & BBQ ",
+      "address": "705 Divisadero St, San Francisco, CA 94117",
+      "phone": "(415) 231-6995",
+      "num_reviews": 654
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 29,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000034",
+      "name": "4505 Meats ",
+      "address": "1 Ferry Building, San Francisco, CA 94111",
+      "phone": "(415) 255-3094",
+      "num_reviews": 445
+    },
+    "entity_b": {
+      "id": "1445980000034",
+      "name": "4505 Meats ",
+      "address": "1 Ferry Building, San Francisco, CA 94111",
+      "phone": "(415) 255-3094",
+      "num_reviews": 440
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 30,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000035",
+      "name": "49th and 6th Halal Food Truck ",
+      "address": "49th St at 6th Ave, New York, NY 10019",
+      "phone": "1445980000000",
+      "num_reviews": 53
+    },
+    "entity_b": {
+      "id": "1445980000035",
+      "name": "49th and 6th Halal Food Truck ",
+      "address": "49th St at 6th Ave, New York, NY 10019",
+      "phone": "1445980000001",
+      "num_reviews": 63
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 31,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000036",
+      "name": "5100 Bar & Grill ",
+      "address": "5100 Erling Ave, Mcfarland, WI 53558",
+      "phone": "(608) 223-5100",
+      "num_reviews": 30
+    },
+    "entity_b": {
+      "id": "1445980000036",
+      "name": "5100 Bar & Grill ",
+      "address": "5100 Erling Ave, Mcfarland, WI 53558",
+      "phone": "(608) 223-5102",
+      "num_reviews": 30
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 32,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000037",
+      "name": "54 Gourmet ",
+      "address": "250 W 54th St, New York, NY 10019",
+      "phone": "(212) 767-0009",
+      "num_reviews": 8
+    },
+    "entity_b": {
+      "id": "1445980000037",
+      "name": "54 Gourmet ",
+      "address": "250 W 54th St, New York, NY 10019",
+      "phone": "(212) 767-0009",
+      "num_reviews": 28
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 33,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000038",
+      "name": "5411 Empanadas ",
+      "address": "Chicago, IL",
+      "phone": "(773) 755-5411",
+      "num_reviews": 2
+    },
+    "entity_b": {
+      "id": "1445980000038",
+      "name": "5411 Empanadas ",
+      "address": "Chicago, IL",
+      "phone": "(773) 755-5412",
+      "num_reviews": 0
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 34,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000039",
+      "name": "5i Indochine Cuisine ",
+      "address": "5407 Sepulveda Blvd, Culver City, CA 90230",
+      "phone": "(310) 572-6000",
+      "num_reviews": 397
+    },
+    "entity_b": {
+      "id": "1445980000039",
+      "name": "5i Indochine Cuisine ",
+      "address": "5407 Sepulveda Blvd, Culver City, CA 90230",
+      "phone": "(310) 572-6002",
+      "num_reviews": 397
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 35,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000040",
+      "name": "5th Element Coffee ",
+      "address": "2510 University Ave, Madison, WI 53705",
+      "phone": "(608) 604-0552",
+      "num_reviews": 25
+    },
+    "entity_b": {
+      "id": "1445980000040",
+      "name": "5th Element Coffee ",
+      "address": "2510 University Ave, Madison, WI 53705",
+      "phone": "(608) 604-0552",
+      "num_reviews": 10
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 36,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000041",
+      "name": "5th Quarter Sports Bar & Grill ",
+      "address": "161 Horizon Dr, Verona, WI 53593",
+      "phone": "(608) 845-9690",
+      "num_reviews": 17
+    },
+    "entity_b": {
+      "id": "1445980000041",
+      "name": "5th Quarter Sports Bar & Grill ",
+      "address": "161 Horizon Dr, Verona, WI 53593",
+      "phone": "(608) 845-9691",
+      "num_reviews": 37
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 37,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000042",
+      "name": "6 Degrees ",
+      "address": "1935 N Damen, Chicago, IL 60647",
+      "phone": "(773) 904-8812",
+      "num_reviews": 148
+    },
+    "entity_b": {
+      "id": "1445980000042",
+      "name": "6 Degrees ",
+      "address": "1935 N Damen, Chicago, IL 60647",
+      "phone": "(773) 904-8814",
+      "num_reviews": 148
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 38,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000043",
+      "name": "608 Restaurant and Bar ",
+      "address": "212 State St, Madison, WI 53703",
+      "phone": "(608) 250-5150",
+      "num_reviews": 22
+    },
+    "entity_b": {
+      "id": "1445980000043",
+      "name": "608 Restaurant and Bar ",
+      "address": "212 State St, Madison, WI 53703",
+      "phone": "(608) 250-5150",
+      "num_reviews": 32
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 39,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000044",
+      "name": "61 Local ",
+      "address": "61 Bergen St, Brooklyn, NY 11201",
+      "phone": "(718) 875-1150",
+      "num_reviews": 190
+    },
+    "entity_b": {
+      "id": "1445980000044",
+      "name": "61 Local ",
+      "address": "61 Bergen St, Brooklyn, NY 11201",
+      "phone": "(718) 875-1151",
+      "num_reviews": 175
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 40,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "1445980000045",
+      "name": "694 Wine & Spirits ",
+      "address": "694 N Milwaukee Ave, Chicago, IL 60642",
+      "phone": "(312) 492-6620",
+      "num_reviews": 279
+    },
+    "entity_b": {
+      "id": "1445980000045",
+      "name": "694 Wine & Spirits ",
+      "address": "694 N Milwaukee Ave, Chicago, IL 60642",
+      "phone": "(312) 492-6622",
+      "num_reviews": 279
+    },
+    "label": "same"
+  }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "pair_id": 1,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/RusinkiewiczKTWM95",
+      "title": "Towards a Cooperative Transaction Model - The Cooperative Activity Model",
+      "authors": "M Rusinkiewicz, W Klas, T Tesch, J Wäsch, P Muth",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/RusinkiewiczKTWM95",
+      "title": "Towards a Cooperative Transaction Model - The Cooperative Activity Model: A Revised Study",
+      "authors": "M Rusinkiewicz, W Klas, T Tesch, J Wäsch, P Muth",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 2,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/EisenbergM02",
+      "title": "SQL/XML is Making Good Progress",
+      "authors": "A Eisenberg, J Melton",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/EisenbergM02",
+      "title": "SQL/XML is Making Good Progress — Updated Analysis",
+      "authors": "A Eisenberg, J Melton",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 3,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/AmmannJR95",
+      "title": "Using Formal Methods to Reason about Semantics-Based Decompositions of Transactions",
+      "authors": "P Ammann, S Jajodia, I Ray",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/AmmannJR95",
+      "title": "A Reassessment of Using Formal Methods to Reason about Semantics-Based Decompositions of Transactions",
+      "authors": "P Ammann, S Jajodia, I Ray",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 4,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Liu02",
+      "title": "Editor's Notes",
+      "authors": "L Liu",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Liu02",
+      "title": "Revisiting Editor's Notes",
+      "authors": "L Liu",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 5,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Hammer02",
+      "title": "Report on the ACM Fourth International Workshop on Data Warehousing and OLAP (DOLAP 2001)",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Hammer02",
+      "title": "Report on the ACM Fourth International Workshop on Data Warehousing and OLAP (DOLAP 2001) (Updated Edition)",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 6,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/FerrandinaMZFM95",
+      "title": "Schema and Database Evolution in the O2 Object Database System",
+      "authors": "F Ferrandina, T Meyer, R Zicari, G Ferran, J Madec",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/FerrandinaMZFM95",
+      "title": "Schema and Database Evolution in the O2 Object Database System (Extended Version)",
+      "authors": "F Ferrandina, T Meyer, R Zicari, G Ferran, J Madec",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 7,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/SubietaKL95",
+      "title": "Procedures in Object-Oriented Query Languages",
+      "authors": "K Subieta, Y Kambayashi, J Leszczylowski",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/SubietaKL95",
+      "title": "Procedures in Object-Oriented Query Languages: A Revised Study",
+      "authors": "K Subieta, Y Kambayashi, J Leszczylowski",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 8,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/BargaL02",
+      "title": "Phoenix Project: Fault-Tolerant Applications",
+      "authors": "R Barga, D Lomet",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/BargaL02",
+      "title": "Phoenix Project: Fault-Tolerant Applications — Updated Analysis",
+      "authors": "R Barga, D Lomet",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 9,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Ouksel02",
+      "title": "Mining the World Wide Web: An Information Search Approach - Book Review",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Ouksel02",
+      "title": "A Reassessment of Mining the World Wide Web: An Information Search Approach - Book Review",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 10,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/MoserKK95",
+      "title": "L/MRP: A Buffer Management Strategy for Interactive Continuous Data Flows in a Multimedia DBMS",
+      "authors": "F Moser, A Kraiss, W Klas",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/MoserKK95",
+      "title": "Revisiting L/MRP: A Buffer Management Strategy for Interactive Continuous Data Flows in a Multimedia DBMS",
+      "authors": "F Moser, A Kraiss, W Klas",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 11,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Konig-RiesMMPPRSVW02",
+      "title": "Report on the NSF Workshop on Building an Infrastructure for Mobile and Wireless Systems",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Konig-RiesMMPPRSVW02",
+      "title": "Report on the NSF Workshop on Building an Infrastructure for Mobile and Wireless Systems (Updated Edition)",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 12,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/ChaudhuriGS95",
+      "title": "Retrieval of Composite Multimedia Objects",
+      "authors": "S Chaudhuri, S Ghandeharizadeh, C Shahabi",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/ChaudhuriGS95",
+      "title": "Retrieval of Composite Multimedia Objects (Extended Version)",
+      "authors": "S Chaudhuri, S Ghandeharizadeh, C Shahabi",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 13,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Kosch02",
+      "title": "MPEG-7 and Multimedia Database Systems",
+      "authors": "H Kosch",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Kosch02",
+      "title": "MPEG-7 and Multimedia Database Systems: A Revised Study",
+      "authors": "H Kosch",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 14,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/LuTD95",
+      "title": "The Fittest Survives: An Adaptive Approach to Query Optimization",
+      "authors": "H Lu, K Tan, S Dao",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/LuTD95",
+      "title": "The Fittest Survives: An Adaptive Approach to Query Optimization — Updated Analysis",
+      "authors": "H Lu, K Tan, S Dao",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 15,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/RossFS02",
+      "title": "Reminiscences on Influential Papers",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/RossFS02",
+      "title": "A Reassessment of Reminiscences on Influential Papers",
+      "authors": "J Smith, A Kumar",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 16,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/TreschPL95",
+      "title": "Type Classification of Semi-Structured Documents",
+      "authors": "M Tresch, N Palmer, A Luniewski",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/TreschPL95",
+      "title": "Revisiting Type Classification of Semi-Structured Documents",
+      "authors": "M Tresch, N Palmer, A Luniewski",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 17,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/Geller02",
+      "title": "Data Mining: Practical Machine Learning Tools and Techniques - Book Review",
+      "authors": "J Geller",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Geller02",
+      "title": "Data Mining: Practical Machine Learning Tools and Techniques - Book Review (Updated Edition)",
+      "authors": "J Geller",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 18,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/MehtaD95",
+      "title": "Managing Intra-operator Parallelism in Parallel Database Systems",
+      "authors": "M Mehta, D DeWitt",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/MehtaD95",
+      "title": "Managing Intra-operator Parallelism in Parallel Database Systems (Extended Version)",
+      "authors": "M Mehta, D DeWitt",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 19,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "journals/sigmod/CaplinskasEV02",
+      "title": "Advances in Databases and Information Systems (ADBIS)",
+      "authors": "A Caplinskas, J Eder, O Vasilecas",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/CaplinskasEV02",
+      "title": "Advances in Databases and Information Systems (ADBIS): A Revised Study",
+      "authors": "A Caplinskas, J Eder, O Vasilecas",
+      "venue": "SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 20,
+    "drift_type": "key",
+    "entity_a": {
+      "id": "conf/vldb/SrikantA95",
+      "title": "Mining Generalized Association Rules",
+      "authors": "R Srikant, R Agrawal",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/SrikantA95",
+      "title": "Mining Generalized Association Rules — Updated Analysis",
+      "authors": "R Srikant, R Agrawal",
+      "venue": "VLDB",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 21,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/HaasNSS95",
+      "title": "Sampling-Based Estimation of the Number of Distinct Values of an Attribute",
+      "authors": "P Haas, J Naughton, S Seshadri, L Stokes",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/HaasNSS95",
+      "title": "Sampling-Based Estimation of the Number of Distinct Values of an Attribute",
+      "authors": "P Haas, J Naughton, S Seshadri, L Stokes, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 22,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/Aberer02",
+      "title": "Book Review Column",
+      "authors": "K Aberer",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Aberer02",
+      "title": "Book Review Column",
+      "authors": "K Aberer, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 23,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/FlodinR95",
+      "title": "Processing Object-Oriented Queries with Invertible Late Bound Functions",
+      "authors": "S Flodin, T Risch",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/FlodinR95",
+      "title": "Processing Object-Oriented Queries with Invertible Late Bound Functions",
+      "authors": "S Flodin, T Risch, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 24,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/Kemper02",
+      "title": "Databases and Transaction Processing: An Application-Oriented Approach - Book Review",
+      "authors": "A Kemper",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Kemper02",
+      "title": "Databases and Transaction Processing: An Application-Oriented Approach - Book Review",
+      "authors": "A Kemper, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 25,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/HvasshovdTBH95",
+      "title": "The ClustRa Telecom Database: High Availability, High Throughput, and Real-Time Response",
+      "authors": "S Hvasshovd, Ø Torbjørnsen, S Bratsberg, P Holager",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/HvasshovdTBH95",
+      "title": "The ClustRa Telecom Database: High Availability, High Throughput, and Real-Time Response",
+      "authors": "S Hvasshovd, Ø Torbjørnsen, S Bratsberg, P Holager, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 26,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/Kim02",
+      "title": "Conceptual Modeling and Specification Generation for B2B Business Process based on ebXML",
+      "authors": "H Kim",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Kim02",
+      "title": "Conceptual Modeling and Specification Generation for B2B Business Process based on ebXML",
+      "authors": "H Kim, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 27,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/LuSL95",
+      "title": "NeuroRule: A Connectionist Approach to Data Mining",
+      "authors": "H Lu, R Setiono, H Liu",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/LuSL95",
+      "title": "NeuroRule: A Connectionist Approach to Data Mining",
+      "authors": "H Lu, R Setiono, H Liu, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 28,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/ErdurD02",
+      "title": "A Multi-Agent System Infrastructure for Software Component Market-Place: An Ontological Perspective",
+      "authors": "R Erdur, O Dikenelli",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/ErdurD02",
+      "title": "A Multi-Agent System Infrastructure for Software Component Market-Place: An Ontological Perspective",
+      "authors": "R Erdur, O Dikenelli, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 29,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/GallersdorferN95",
+      "title": "Improving Performance in Replicated Databases through Relaxed Coherency",
+      "authors": "R Gallersdörfer, M Nicola",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/GallersdorferN95",
+      "title": "Improving Performance in Replicated Databases through Relaxed Coherency",
+      "authors": "R Gallersdörfer, M Nicola, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 30,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/CiliaB02",
+      "title": "An Active Functionality Service for E-Business Applications",
+      "authors": "M Cilia, A Buchmann",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/CiliaB02",
+      "title": "An Active Functionality Service for E-Business Applications",
+      "authors": "M Cilia, A Buchmann, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 31,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/HummerLW02",
+      "title": "Contracting in the Days of eBusiness",
+      "authors": "W Hümmer, W Lehner, H Wedekind",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/HummerLW02",
+      "title": "Contracting in the Days of eBusiness",
+      "authors": "W Hümmer, W Lehner, H Wedekind, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 32,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/LometT95",
+      "title": "Redo Recovery after System Crashes",
+      "authors": "D Lomet, M Tuttle",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/LometT95",
+      "title": "Redo Recovery after System Crashes",
+      "authors": "D Lomet, M Tuttle, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 33,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/Wang95",
+      "title": "DB2 Query Parallelism: Staging and Implementation",
+      "authors": "Y Wang",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/Wang95",
+      "title": "DB2 Query Parallelism: Staging and Implementation",
+      "authors": "Y Wang, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 34,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/Winslett02a",
+      "title": "David DeWitt Speaks Out",
+      "authors": "M Winslett",
+      "venue": "ecord",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Winslett02a",
+      "title": "David DeWitt Speaks Out",
+      "authors": "M Winslett, J Doe",
+      "venue": "ecord (Proceedings)",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 35,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/SumiyaYTSI95",
+      "title": "A Product Specification Database for Visual Prototyping",
+      "authors": "K Sumiya, K Yasutake, H Tanaka, N Sanada, Y Imai",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/SumiyaYTSI95",
+      "title": "A Product Specification Database for Visual Prototyping",
+      "authors": "K Sumiya, K Yasutake, H Tanaka, N Sanada, Y Imai, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 36,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/Camps02",
+      "title": "From Ternary Relationship to Relational Tables: A Case Against Common Beliefs",
+      "authors": "R Camps",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/Camps02",
+      "title": "From Ternary Relationship to Relational Tables: A Case Against Common Beliefs",
+      "authors": "R Camps, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 37,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/DidriksenGD95",
+      "title": "Database De-Centralization - A Practical Approach",
+      "authors": "T Didriksen, C Galindo-Legaria, E Dahle",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/DidriksenGD95",
+      "title": "Database De-Centralization - A Practical Approach",
+      "authors": "T Didriksen, C Galindo-Legaria, E Dahle, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 38,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/HalkidiBV02",
+      "title": "Cluster Validity Methods: Part I",
+      "authors": "M Halkidi, Y Batistakis, M Vazirgiannis",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/HalkidiBV02",
+      "title": "Cluster Validity Methods: Part I",
+      "authors": "M Halkidi, Y Batistakis, M Vazirgiannis, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 39,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "journals/sigmod/PourabbasR02",
+      "title": "A Pictorial Query Language for Querying Geographic Databases using Positional and OLAP Operators",
+      "authors": "E Pourabbas, M Rafanelli",
+      "venue": "SIGMOD Record",
+      "year": 2002
+    },
+    "entity_b": {
+      "id": "journals/sigmod/PourabbasR02",
+      "title": "A Pictorial Query Language for Querying Geographic Databases using Positional and OLAP Operators",
+      "authors": "E Pourabbas, M Rafanelli, J Doe",
+      "venue": "ACM SIGMOD Record",
+      "year": 2003
+    },
+    "label": "same"
+  },
+  {
+    "pair_id": 40,
+    "drift_type": "nonkey",
+    "entity_a": {
+      "id": "conf/vldb/HoelS95",
+      "title": "Benchmarking Spatial Join Operations with Spatial Output",
+      "authors": "E Hoel, H Samet",
+      "venue": "VLDB",
+      "year": 1995
+    },
+    "entity_b": {
+      "id": "conf/vldb/HoelS95",
+      "title": "Benchmarking Spatial Join Operations with Spatial Output",
+      "authors": "E Hoel, H Samet, J Doe",
+      "venue": "VLDB Conference",
+      "year": 1996
+    },
+    "label": "same"
+  }
+]
